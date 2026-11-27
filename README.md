@@ -1,16 +1,46 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://soft-go.ru">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./logo-light.svg">
+      <img alt="SOFT-GO" src="./logo-light.svg" width="450">
+    </picture>
+  </a>
+</p>
 
-<!--
-**soft-go-ru/soft-go-ru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Software solutions and digital products.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://soft-go.ru">Official website</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Soft-Go
+
+Soft-Go is an independent software development brand focused on creating reliable, lightweight and efficient software.
+
+## Our principles
+
+- Simplicity
+- Performance
+- Security
+- Independence
+- Reliability
+
+## Projects
+
+| Project | Description |
+|---|---|
+| Ama Browser | Independent web browser |
+| Terminal Trim | Visual Studio Code extension |
+| Profile Header | Chrome extension |
+
+---
+
+<p align="center">
+  <strong>SOFT-GO</strong><br>
+  Solutions that move you forward.
+</p>
